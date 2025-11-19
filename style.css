@@ -1,0 +1,59 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 20px;
+}
+
+
+.title {
+text-align: center;
+margin-bottom: 20px;
+}
+
+
+/* GRID для главной страницы */
+.teachers-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+}
+
+
+.teacher-card {
+display: flex;
+flex-direction: column;
+background: #f0f0f0;
+padding: 15px;
+border-radius: 8px;
+text-decoration: none;
+color: black;
+transition: 0.2s;
+}
+
+
+.teacher-card img {
+width: 100%;
+border-radius: 8px;
+margin-bottom: 10px;
+}
+
+
+.teacher-card:hover {
+background: #e0e0e0;
+}
+
+
+/* Страница преподавателя */
+.teacher-page {
+max-width: 600px;
+margin: auto;
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+
+.teacher-photo {
+width: 100%;
+border-radius: 10px;
+}
